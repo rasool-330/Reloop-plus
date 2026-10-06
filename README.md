@@ -1,5 +1,7 @@
 # Reloop Plus
 
+🚀 **[Live Demo](https://reloop-plus-vert.vercel.app/)**
+
 Circular-economy platform: Resell · Repair · Recycle. AI recommends one action; the user chooses. All execution (payments, logistics, KYC) is mocked.
 
 ## Tech stack
